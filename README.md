@@ -152,6 +152,8 @@ My goal is to keep improving my engineering fundamentals, build maintainable sof
 I'm interested in software development, AI, automation, infrastructure, and collaborating with people who enjoy building useful technology.
 
 - **GitHub:** [@rahul-v-prijeesh](https://github.com/rahul-v-prijeesh)
+- **LinkedIn:** [rahul-v-prijeesh](https://www.linkedin.com/in/rahul-v-prijeesh)
+- **Instagram:** [@rahulvprijeesh](https://www.instagram.com/rahulvprijeesh/)
 
 ---
 
